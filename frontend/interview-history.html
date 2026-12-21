@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Interview History — AI Mock Interview System</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <link href="/assets/css/styles.css" rel="stylesheet" />
+</head>
+<body>
+  <div class="app-shell">
+    <div id="sidebarMount"></div>
+    <div class="app-main">
+      <div id="topbarMount"></div>
+      <main class="app-content">
+        <!-- Comparison Chart Card -->
+        <div class="saas-card p-4 mb-4">
+          <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
+            <div>
+              <h5 class="fw-bold mb-0">Performance Comparison Across Interviews</h5>
+              <div class="small text-muted">Compare your average scores over time</div>
+            </div>
+            <a href="/interview-setup.html" class="btn btn-purple btn-sm">+ Start New Interview</a>
+          </div>
+          <div id="comparisonChartWrap" style="height: 240px;">
+            <canvas id="historyComparisonChart"></canvas>
+          </div>
+          <div id="comparisonEmpty" class="empty-state d-none py-4">
+            <i class="bi bi-graph-up"></i>
+            <p class="mb-0">Complete at least one interview to compare scores across sessions.</p>
+          </div>
+        </div>
+
+        <!-- Filters & History Table -->
+        <div class="saas-card p-4">
+          <div class="row g-3 align-items-center mb-3">
+            <div class="col-md-4">
+              <h5 class="fw-bold mb-0">All Interview Sessions</h5>
+            </div>
+            <div class="col-md-4">
+              <select id="filterRole" class="form-select form-select-sm">
+                <option value="">All Job Roles</option>
+                <option>Python Developer</option>
+                <option>Java Developer</option>
+                <option>SQL Developer</option>
+                <option>Frontend Developer</option>
+                <option>Backend Developer</option>
+                <option>Full Stack Developer</option>
+              </select>
+            </div>
+            <div class="col-md-4">
+              <select id="filterStatus" class="form-select form-select-sm">
+                <option value="">All Statuses</option>
+                <option value="completed">Completed</option>
+                <option value="in_progress">In Progress</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="table-responsive" id="historyTableWrap">
+            <table class="table align-middle mb-0">
+              <thead class="table-light small text-uppercase text-muted">
+                <tr>
+                  <th>Date</th>
+                  <th>Job Role</th>
+                  <th>Type</th>
+                  <th>Difficulty</th>
+                  <th>Answered</th>
+                  <th>Score</th>
+                  <th>Status</th>
+                  <th class="text-end">Actions</th>
+                </tr>
+              </thead>
+              <tbody id="historyTableBody"></tbody>
+            </table>
+          </div>
+          <div id="historyEmpty" class="empty-state d-none">
+            <i class="bi bi-clock-history"></i>
+            <p class="fw-semibold mb-1">No matching interviews found</p>
+            <a href="/interview-setup.html" class="btn btn-purple btn-sm mt-2">Configure Interview</a>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+  <script type="module" src="/assets/js/interview-history.js"></script>
+</body>
+</html>

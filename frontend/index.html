@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Mock Interview System — Practice Technical Interviews with AI</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <link href="/assets/css/styles.css" rel="stylesheet" />
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-navy py-3 border-bottom border-secondary border-opacity-25 sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold d-flex align-items-center gap-2" href="/">
+        <span class="sidebar-brand-icon"><i class="bi bi-cpu-fill"></i></span>
+        <span>AI Mock Interview System</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#landingNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="landingNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+          <li class="nav-item"><a class="nav-link" href="#features">Features</a></li>
+          <li class="nav-item"><a class="nav-link" href="#how-it-works">How It Works</a></li>
+          <li class="nav-item"><a class="nav-link" href="/login.html">Login</a></li>
+          <li class="nav-item"><a class="btn btn-purple px-4" href="/register.html">Get Started</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="landing-hero">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-7">
+          <span class="hero-badge mb-3">
+            <i class="bi bi-stars"></i> Powered by Google Gemini, LangChain &amp; ChromaDB
+          </span>
+          <h1 class="display-5 fw-extrabold mb-3 lh-sm">
+            Master Your Next Technical Interview with Real-Time AI Evaluation
+          </h1>
+          <p class="lead text-light opacity-75 mb-4">
+            Practice role-specific Technical, Coding, and HR interviews. Get strict AI answer grading out of 10, personalized resume-based questions, and a RAG-powered interview prep assistant.
+          </p>
+          <div class="d-flex flex-wrap gap-3">
+            <a href="/register.html" class="btn btn-purple btn-lg px-4">
+              Get Started Free <i class="bi bi-arrow-right ms-1"></i>
+            </a>
+            <a href="/login.html" class="btn btn-outline-light btn-lg px-4">
+              Sign In
+            </a>
+          </div>
+          <div class="d-flex flex-wrap gap-4 mt-4 pt-2 text-light opacity-75 small">
+            <span><i class="bi bi-check-circle-fill text-info me-1"></i> 6 Developer Tracks</span>
+            <span><i class="bi bi-check-circle-fill text-info me-1"></i> Resume PDF Parser</span>
+            <span><i class="bi bi-check-circle-fill text-info me-1"></i> Detailed Topic Reports</span>
+          </div>
+        </div>
+        <div class="col-lg-5">
+          <div class="bg-white text-dark rounded-4 p-4 shadow-lg">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+              <span class="badge bg-purple-soft px-3 py-2">Sample AI Evaluation</span>
+              <span class="score-pill score-high">8.5 / 10</span>
+            </div>
+            <p class="fw-semibold mb-2">Q: Explain the difference between Python lists and tuples, and when to use each.</p>
+            <div class="bg-light rounded-3 p-3 small text-muted mb-3">
+              "Lists are mutable sequences while tuples are immutable, making tuples safer for fixed records and usable as dictionary keys..."
+            </div>
+            <div class="small">
+              <div class="text-success fw-semibold mb-1"><i class="bi bi-check-circle me-1"></i> Strong conceptual clarity</div>
+              <div class="text-warning fw-semibold"><i class="bi bi-exclamation-circle me-1"></i> Missing: Memory overhead &amp; hashability details</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section id="features" class="py-5">
+    <div class="container py-3">
+      <div class="text-center mb-5">
+        <span class="badge bg-purple-soft px-3 py-2 mb-2">PLATFORM CAPABILITIES</span>
+        <h2 class="fw-bold">Everything You Need to Crack Interviews</h2>
+        <p class="text-muted">Built as an end-to-end SaaS experience, not a generic chatbot.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4">
+          <div class="feature-card">
+            <div class="feature-icon"><i class="bi bi-sliders"></i></div>
+            <h5 class="fw-bold">Role &amp; Difficulty Control</h5>
+            <p class="text-muted mb-0">Configure interviews across Python, Java, SQL, Frontend, Backend, and Full Stack roles with Beginner to Advanced levels.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="feature-card">
+            <div class="feature-icon"><i class="bi bi-clipboard2-check"></i></div>
+            <h5 class="fw-bold">Strict AI Evaluation</h5>
+            <p class="text-muted mb-0">Answers are graded out of 10 across correctness, relevance, depth, completeness, and clarity—with improved sample answers.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="feature-card">
+            <div class="feature-icon"><i class="bi bi-file-earmark-text"></i></div>
+            <h5 class="fw-bold">AI Resume Analyzer</h5>
+            <p class="text-muted mb-0">Upload your PDF resume to extract skills, projects, and experience, then launch tailored interview questions from your own CV.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="feature-card">
+            <div class="feature-icon"><i class="bi bi-database-check"></i></div>
+            <h5 class="fw-bold">RAG Prep Chatbot</h5>
+            <p class="text-muted mb-0">Upload study PDFs into ChromaDB and ask technical questions grounded strictly in your uploaded preparation materials.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="feature-card">
+            <div class="feature-icon"><i class="bi bi-bar-chart-line"></i></div>
+            <h5 class="fw-bold">Performance Analytics</h5>
+            <p class="text-muted mb-0">Visualize score trends, strong vs. weak topics, and actionable improvement suggestions saved to your account.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="feature-card">
+            <div class="feature-icon"><i class="bi bi-shield-lock"></i></div>
+            <h5 class="fw-bold">Private History &amp; Reports</h5>
+            <p class="text-muted mb-0">Secure JWT authentication ensures your interview history, resumes, and reports remain strictly private to you.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works -->
+  <section id="how-it-works" class="py-5 bg-white border-top border-bottom">
+    <div class="container py-3">
+      <div class="text-center mb-5">
+        <h2 class="fw-bold">How It Works in 3 Simple Steps</h2>
+      </div>
+      <div class="row g-4 text-center">
+        <div class="col-md-4">
+          <div class="p-4">
+            <div class="rounded-circle bg-purple-soft fw-bold fs-4 mx-auto mb-3 d-flex align-items-center justify-content-center" style="width:56px;height:56px;">1</div>
+            <h5 class="fw-bold">Configure or Upload Resume</h5>
+            <p class="text-muted">Pick your target job role, difficulty, and interview type—or personalize questions from your PDF resume.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="p-4">
+            <div class="rounded-circle bg-purple-soft fw-bold fs-4 mx-auto mb-3 d-flex align-items-center justify-content-center" style="width:56px;height:56px;">2</div>
+            <h5 class="fw-bold">Take Timed Interview</h5>
+            <p class="text-muted">Answer one question at a time in a distraction-free session with timer tracking and progress indicators.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="p-4">
+            <div class="rounded-circle bg-purple-soft fw-bold fs-4 mx-auto mb-3 d-flex align-items-center justify-content-center" style="width:56px;height:56px;">3</div>
+            <h5 class="fw-bold">Review AI Report</h5>
+            <p class="text-muted">Get question-by-question feedback, missing concepts, weak topic alerts, and compare progress over time.</p>
+          </div>
+        </div>
+      </div>
+      <div class="text-center mt-4">
+        <a href="/register.html" class="btn btn-purple btn-lg px-5">Get Started Now</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-navy text-light py-4 text-center small">
+    <div class="container">
+      <span class="opacity-75">AI Mock Interview System &middot; FastAPI, MySQL, Bootstrap 5, Google Gemini, LangChain &amp; ChromaDB</span>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

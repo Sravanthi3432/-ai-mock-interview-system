@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resume Analyzer — AI Mock Interview System</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <link href="/assets/css/styles.css" rel="stylesheet" />
+</head>
+<body>
+  <div class="app-shell">
+    <div id="sidebarMount"></div>
+    <div class="app-main">
+      <div id="topbarMount"></div>
+      <main class="app-content">
+        <div class="row g-4">
+          <!-- Upload & Saved List -->
+          <div class="col-lg-5">
+            <div class="saas-card p-4 mb-4">
+              <h5 class="fw-bold mb-1">Upload PDF Resume</h5>
+              <p class="text-muted small mb-3">AI extracts your skills, projects, education, and experience (max 5 MB PDF).</p>
+              <form id="resumeUploadForm">
+                <div class="mb-3">
+                  <input type="file" class="form-control" id="resumeFileInput" accept=".pdf,application/pdf" required />
+                </div>
+                <button type="submit" id="uploadResumeBtn" class="btn btn-purple w-100">
+                  <i class="bi bi-cloud-arrow-up me-1"></i> Upload &amp; Analyze Resume
+                </button>
+              </form>
+            </div>
+
+            <div class="saas-card p-4">
+              <h6 class="fw-bold mb-3">Uploaded Resumes</h6>
+              <div id="resumesList" class="d-grid gap-2"></div>
+              <div id="resumesEmpty" class="empty-state py-4 d-none">
+                <i class="bi bi-file-earmark-pdf"></i>
+                <p class="small mb-0">No resumes uploaded yet.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Parsed Details & Personalized Launch -->
+          <div class="col-lg-7">
+            <div class="saas-card p-4 h-100" id="resumeDetailCard">
+              <div id="resumeDetailEmpty" class="empty-state">
+                <i class="bi bi-person-badge"></i>
+                <h6 class="fw-bold">Select or Upload a Resume</h6>
+                <p class="small mb-0">Extracted candidate details and personalized interview launcher will appear here.</p>
+              </div>
+
+              <div id="resumeDetailContent" class="d-none">
+                <div class="d-flex flex-wrap justify-content-between align-items-start gap-2 mb-3 pb-3 border-bottom">
+                  <div>
+                    <h4 class="fw-bold mb-1" id="parsedCandidateName">Candidate</h4>
+                    <div class="small text-muted" id="parsedFileName">resume.pdf</div>
+                  </div>
+                  <div class="d-flex align-items-center gap-2">
+                    <span class="badge bg-purple-soft px-3 py-2">AI Parsed</span>
+                    <button type="button" id="deleteResumeBtn" class="btn btn-outline-danger btn-sm" title="Delete Resume">
+                      <i class="bi bi-trash"></i>
+                    </button>
+                  </div>
+                </div>
+
+                <div class="mb-3">
+                  <div class="small fw-bold text-uppercase text-muted mb-2">Technical Skills</div>
+                  <div id="parsedSkills" class="d-flex flex-wrap gap-2"></div>
+                </div>
+
+                <div class="mb-3">
+                  <div class="small fw-bold text-uppercase text-muted mb-2">Education</div>
+                  <ul id="parsedEducation" class="small ps-3 mb-0"></ul>
+                </div>
+
+                <div class="mb-3">
+                  <div class="small fw-bold text-uppercase text-muted mb-2">Projects</div>
+                  <ul id="parsedProjects" class="small ps-3 mb-0"></ul>
+                </div>
+
+                <div class="mb-4">
+                  <div class="small fw-bold text-uppercase text-muted mb-2">Experience</div>
+                  <ul id="parsedExperience" class="small ps-3 mb-0"></ul>
+                </div>
+
+                <!-- Launch Personalized Interview -->
+                <div class="p-3 rounded-3 bg-light border">
+                  <h6 class="fw-bold mb-3"><i class="bi bi-stars text-purple me-1"></i> Start Resume-Based Mock Interview</h6>
+                  <div class="row g-2 mb-3">
+                    <div class="col-md-4">
+                      <select id="resJobRole" class="form-select form-select-sm">
+                        <option>Python Developer</option>
+                        <option>Java Developer</option>
+                        <option>SQL Developer</option>
+                        <option>Frontend Developer</option>
+                        <option>Backend Developer</option>
+                        <option selected>Full Stack Developer</option>
+                      </select>
+                    </div>
+                    <div class="col-md-4">
+                      <select id="resDifficulty" class="form-select form-select-sm">
+                        <option>Beginner</option>
+                        <option selected>Intermediate</option>
+                        <option>Advanced</option>
+                      </select>
+                    </div>
+                    <div class="col-md-4">
+                      <select id="resType" class="form-select form-select-sm">
+                        <option selected>Technical Interview</option>
+                        <option>Mixed Interview</option>
+                        <option>Coding Interview</option>
+                      </select>
+                    </div>
+                  </div>
+                  <button type="button" id="launchResumeInterviewBtn" class="btn btn-purple w-100">
+                    Generate Personalized Questions &amp; Start
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script type="module" src="/assets/js/resume-upload.js"></script>
+</body>
+</html>
